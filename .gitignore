@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Excel temp
+~$*.xlsx
+# Output files (optional - you might want to exclude the generated xlsx)
+# Registration_Form.xlsx
